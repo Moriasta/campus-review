@@ -33,6 +33,23 @@ Windows PowerShell 啟用環境時改用 `.\.venv\Scripts\Activate.ps1`。開啟
 - 分數限 1 至 5 的整數，其他值以 3 分計。情緒限正面、中立、負面，無效時以中立計。
 - 平均先以十進位四捨五入至小數第一位，再依顯示平均由高至低、評論數由多至少、設定清單順序排列。未收到評論的餐廳平均顯示「無」並置底。
 
+## 系統架構
+
+| 職責 | 檔案 | 負責內容 |
+| --- | --- | --- |
+| 設定 | `config.py` | 餐廳與情緒清單、字數上限、模型名稱、資料庫檔名 |
+| AI 呼叫與解讀 | `ai_client.py` | 讀取金鑰、呼叫 Groq、將回覆整理成欄位，並提供假的 AI `FakeAnalyzer` |
+| 資料 | `storage.py` | 所有 SQL：建表、新增評論、各餐廳統計 |
+| 應用邏輯 | `service.py` | 輸入檢查與訊息、預設值、平均取位、排序規則 |
+| 介面 | `ui.py` | 建立 Gradio 頁面，將按鈕事件轉交應用邏輯 |
+| 介面 | `presentation.py` | 讀取 `web/` 的樣板並組成頁面 |
+| 介面 | `web/view.html`、`web/style.css`、`web/ui.js`、`web/hero.svg` | 畫面結構、樣式、互動與插圖 |
+| 啟動 | `app.py` | 選擇執行模式，組裝以上各層並啟動伺服器 |
+
+其他檔案：`requirements.txt` 列出相依套件，`.env.example` 是金鑰設定範本，`.gitignore` 排除金鑰與資料庫。
+
+新增評論的流程為：介面 → 應用邏輯 → AI 解讀 → 應用邏輯 → 資料 → 介面。
+
 ## 資料安全
 
 SQLite 保存成功評論原文，不加密。網頁僅提供彙總統計和當次送出結果，支援多人連線至同一個伺服器。請限制資料夾讀取權限，並於用途結束後依需要移除資料。Git 已排除金鑰、資料庫及快取。可執行 `git check-ignore .env data/demo.sqlite3 data/reviews.sqlite3` 檢查。

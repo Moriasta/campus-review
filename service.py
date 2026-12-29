@@ -55,7 +55,7 @@ class ReviewService:
             number = self.store.add(content, name, rating, mood)
         except StorageError:
             return Result(False, STORAGE_FAILURE)
-        return Result(True, f"已收到第 {number} 則評論：{name} {rating} 分（{mood}）。")
+        return Result(True, f"已收到第 {number} 則評論：{name} {rating} 分（{mood}）。謝謝你的回饋！")
 
     def statistics(self) -> list[Stat]:
         totals = self.store.totals("正面")

@@ -11,6 +11,7 @@ body, .gradio-container { margin:0!important; padding:0!important; max-width:non
 #canteen .symbols { position:absolute; width:0; height:0 }
 #canteen .ic { display:inline-block; width:19px; height:19px; flex:none; stroke:currentColor; fill:none; stroke-width:1.9; stroke-linejoin:round; stroke-linecap:round; vertical-align:middle }
 #canteen .wrap { width:min(1110px,92%); margin:auto; padding:0 }
+#canteen .usage { padding:9px 4%; font-size:14px; text-align:center; color:#6a503c; background:#fff0c8 }
 #canteen .top { background:#fff; border-bottom:1px solid var(--line) }
 #canteen .nav, #canteen .brand, #canteen button, #canteen .mode, #canteen .heading, #canteen h2, #canteen .privacy {
   display:flex; align-items:center; gap:8px

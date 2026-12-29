@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 206" fill="none" aria-hidden="true">
+  <defs>
+    <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.2" fill="#e67734" opacity=".38"/>
+    </pattern>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- A pencil sketch of the campus behind the lunch tray. -->
+    <g stroke="#ecc878" stroke-width="2.2" fill="#ffe8ae">
+      <path d="M21 169v-58h84v58M104 169V73h37v96M139 169v-51h78v51M419 168v-61h57v60"/>
+      <path d="M17 111h86l-8-14H34Zm83-38 22-22 23 22ZM122 51V35l14 5-14 6M140 118h76l-14-12h-61M415 106h64l-13-12h-36Z"/>
+      <circle cx="122" cy="90" r="10" fill="#fff3cf"/><path d="M122 84v6l5 3M112 108v27m10-27v27m10-27v27"/>
+      <path d="M34 122v10m13-10v10m15-10v10m13-10v10m13-10v10m350-16v15m12-15v15m12-15v15"/>
+      <path d="M5 175c-6-15 4-29 17-27-1-23 36-23 35-3 17-11 39 3 37 27m305 2c1-17 18-25 30-17-3-18 23-28 34-10 12-2 22 13 16 27"/>
+      <path d="M9 177h469"/>
+    </g>
+    <g stroke="#573321" stroke-width="3.5">
+      <ellipse cx="261" cy="181" rx="174" ry="11" fill="#efbc5c" opacity=".6" stroke="none"/>
+      <!-- Cold milk tea -->
+      <g transform="rotate(9 386 123)">
+        <path fill="#b4d596" d="m391 69 5-51q7-4 12 1l-6 52"/>
+        <path fill="#fffdf4" d="m347 67 9 100q0 12 31 12t31-12l8-100Z"/>
+        <path fill="#db9350" stroke="none" d="M352 89q16-6 30-1t39 0l-6 76q0 10-28 10t-28-10Z"/>
+        <path fill="#f4c887" stroke="none" d="M355 95q17-7 33-1 18 5 32 0l-4 58q-20 9-56 2Z"/>
+        <path fill="#fff3d9" d="M346 61q5-21 39-22 36-1 41 22"/>
+        <rect x="341" y="60" width="90" height="12" rx="6" fill="#fffdf8"/>
+        <path d="m355 83 2 24m5-54 6-4" stroke="#fff" stroke-width="5"/>
+        <path d="M383 120q5 8 10-1" stroke-width="3"/>
+        <g fill="#573321" stroke="none">
+          <ellipse cx="372" cy="116" rx="3" ry="4"/><ellipse cx="402" cy="116" rx="3" ry="4"/>
+          <circle cx="369" cy="152" r="5"/><circle cx="384" cy="158" r="6"/><circle cx="401" cy="153" r="6"/>
+          <circle cx="398" cy="167" r="5"/><circle cx="411" cy="163" r="4"/><circle cx="372" cy="166" r="5"/>
+        </g>
+        <path d="M365 124h6m31 0h6" stroke="#eb8152" stroke-width="5"/>
+      </g>
+      <!-- Chopsticks, noodles and greens -->
+      <path fill="#c97a4f" d="M201 63 337 5q5-1 6 6L205 68Z"/>
+      <path fill="#e89b59" d="m205 64 147-44q5 0 5 7L205 70Z"/>
+      <path fill="#ffd466" d="M210 103c13-20-6-37 2-43 2-2 5-1 6 1 1-6 7-6 9-4 1-6 6-6 9-4 1-6 9-6 10 1-2 17 10 31-2 53Z"/>
+      <path stroke="#c88535" stroke-width="2.7" d="M218 61c-2 15 8 20 0 38m9-42c-3 16 8 24 0 40m9-44c-3 17 8 22 1 43"/>
+      <ellipse cx="244" cy="107" rx="102" ry="24" fill="#fff9e8"/>
+      <path fill="#8fc45d" d="M167 107c-22-5-19-24-6-23-3-17 19-23 27-10 11-8 23 3 20 18 13 1 16 10 14 17Z"/>
+      <path d="m174 84 18 20m-4-16 3 13-13-3" stroke="#4e8344" stroke-width="2.6"/>
+      <path fill="#fdba75" d="M277 105c-1-19 14-32 33-25 10 4 20 16 18 26Z"/>
+      <path d="m295 88 14 9m-8-12 12 7" stroke="#fff4d1"/>
+      <path fill="#f8c748" d="M172 111c37-29 59-14 78-22 10-6 32-1 35 8 9-5 31-3 40 13-28 17-117 20-153 1Z"/>
+      <path d="M184 114q28-20 51-10t46 3q23-13 36 2m-117 7q22-10 36-3t49-2" stroke="#b27227" stroke-width="2.5"/>
+      <g transform="rotate(-24 273 92)">
+        <path fill="#fffef1" d="M247 105c-6-9 1-35 19-41s38 15 32 39q-24 8-51 2Z"/>
+        <circle cx="273" cy="88" r="14" fill="#ff9a30" stroke-width="2.7"/>
+        <path d="m268 82 4-2" stroke="#ffdc76"/>
+      </g>
+      <g fill="#80b861" stroke-width="2.4">
+        <ellipse cx="235" cy="99" rx="7" ry="3.5" transform="rotate(-22 235 99)"/>
+        <ellipse cx="301" cy="105" rx="6" ry="3.5"/><path d="m208 94 9 3-2 6-10-3Z"/>
+      </g>
+      <!-- Bowl -->
+      <path d="M205 168q-3 18 11 18h57q12-1 11-18Z" fill="#fffbeb"/>
+      <path fill="#ff713b" d="M142 106q92 24 204 0c-10 47-50 72-102 72s-94-23-102-72Z"/>
+      <path fill="url(#grain)" stroke="none" d="M157 126q65 46 175 1-27 52-102 48-50-3-73-49Z"/>
+      <path d="M143 101q103 23 202 0c7-1 7 10 1 12q-103 24-204 0c-6-2-6-13 1-12Z" fill="#fffaf1"/>
+      <path d="M165 128q6 12 17 18" stroke="#ffbb84" stroke-width="5"/>
+      <g fill="#483124" stroke="none"><ellipse cx="217" cy="143" rx="4" ry="5.4"/><ellipse cx="271" cy="143" rx="4" ry="5.4"/></g>
+      <path d="M236 148q8 12 16 0"/>
+      <path d="M202 151h8m67 0h8" stroke="#ffb380" stroke-width="6"/>
+      <!-- Onigiri -->
+      <g transform="rotate(-9 128 146)">
+        <path fill="#fffdf3" d="M83 175c-18-8 3-36 16-56 14-21 27-27 39-11 17 20 40 53 29 67-10 11-69 8-84 0Z"/>
+        <path fill="#495940" d="M103 181v-25q0-4 4-4h30q4 0 4 4v25Z"/>
+        <path d="m97 136 3-4m15-15 3-3m30 21 3 4m-59 20-1 4m39-46 1 2" stroke="#ead6ae" stroke-width="3"/>
+        <path d="M106 136v3m30-3v3m-20 2q5 7 10 0"/>
+        <path d="M98 145h6m35 0h6" stroke="#ffb193" stroke-width="4"/>
+      </g>
+    </g>
+    <g stroke="#eb8733" stroke-width="3.5">
+      <path d="M74 75q-15 0-16-15-1 15-15 15 14 0 15 15 1-15 16-15Zm382-21q-10 0-11-12-1 12-12 12 11 0 12 11 1-11 11-11Z" fill="#ffc53b"/>
+      <path d="m157 45-10-8m24 1-5-15m18 11 3-10M461 74l5-4"/>
+    </g>
+  </g>
+</svg>

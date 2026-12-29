@@ -45,10 +45,21 @@ Windows PowerShell 啟用環境時改用 `.\.venv\Scripts\Activate.ps1`。開啟
 | 介面 | `presentation.py` | 讀取 `web/` 的樣板並組成頁面 |
 | 介面 | `web/view.html`、`web/style.css`、`web/ui.js`、`web/hero.svg` | 畫面結構、樣式、互動與插圖 |
 | 啟動 | `app.py` | 選擇執行模式，組裝以上各層並啟動伺服器 |
+| 測試 | `tests/` | 以假的 AI 與暫存資料庫驗證功能 |
+| 自動檢查 | `.github/workflows/ci.yml` | 在 PR 與 main 更新時執行測試 |
 
-其他檔案：`requirements.txt` 列出相依套件，`.env.example` 是金鑰設定範本，`.gitignore` 排除金鑰與資料庫。
+其他檔案：`requirements.txt` 列出相依套件，`requirements-dev.txt` 另加測試工具，`.env.example` 是金鑰設定範本，`.gitignore` 排除金鑰與資料庫。
 
 新增評論的流程為：介面 → 應用邏輯 → AI 解讀 → 應用邏輯 → 資料 → 介面。
+
+## 執行測試
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+```
+
+測試使用假的 AI，不需要金鑰。每個 PR 都會由 GitHub Actions 執行同一組測試。
 
 ## 資料安全
 
